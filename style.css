@@ -31,7 +31,7 @@ body {
 body {
   /*background: var(--main-bg);*/
   color: var(--text-main);
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -92,17 +92,17 @@ nav.nav-desktop {
   flex: 1 1 0;
   display: flex;
   justify-content: center;
-  font-family: "Griffy", cursive;
-  font-size: 25px;
-  gap: 38px;
+  font-size: 16px;
+  gap: 8px;
 }
 
 nav.nav-desktop a {
   color: var(--text-main);
   text-decoration: none;
   font-weight: 500;
+  white-space: nowrap;
   transition: color 0.2s;
-  padding: 4px 10px;
+  padding: 8px 12px;
 }
 
 nav.nav-desktop a:hover,
@@ -360,77 +360,97 @@ h2 {
   margin-bottom: 15px;
 }
 
-.home-title {
-  color: #fff;
-  font-size: 6em;
-  font-weight: 500;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-  margin-top: 24px;
-  text-shadow: 0 6px 36px #0009;
+/* Accueil : en-tête de page */
+.home-main {
+  max-width: 960px;
+}
+
+.home-hero {
   text-align: center;
-  font-family: "Griffy";
+  padding: 32px 0 8px;
 }
 
-.home-subtitle {
-  color: #fff;
-  font-family: "Griffy", cursive;
-  font-size: 1.6em;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-  margin-top: 24px;
-  text-shadow: 0 6px 36px #0009;
-  text-align: center;
+.home-hero-title {
+  font-size: 2.4em;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  text-shadow: 0 4px 24px #0008;
 }
 
-.home-subtitle-desc {
-  color: #fff;
-  font-size: 1.2em;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-  margin-top: 24px;
-  text-shadow: 0 6px 36px #0009;
-  text-align: left;
+.home-tagline {
+  color: var(--accent);
+  font-size: 0.95em;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0;
 }
 
-.home-features-title {
-  color: #fff;
-  font-family: "Griffy", cursive;
-  font-size: 2.2em;
-  font-weight: 800;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
-  margin-top: 24px;
-  text-shadow: 0 6px 36px #0009;
-  text-align: center;
-}
-
-/* Image home responsive */
 .home-logo {
   display: block;
   max-width: 100%;
-  width: 160px;
+  width: 140px;
   height: auto;
-  margin: 0 auto 20px auto;
-  border-radius: 16px;
+  margin: 0 auto 24px auto;
+  border-radius: 28px;
+  box-shadow: 0 8px 32px #0007;
 }
 
-@media (max-width: 600px) {
-  .home-logo {
-    width: 60%;
-    max-width: 150px;
-  }
+/* Accueil : présentation et fonctionnalités */
+.home-features-title {
+  font-size: 1.8em;
+  font-weight: 600;
+  text-align: center;
+  margin: 56px 0 12px;
 }
 
-.home-desc {
+.home-intro {
   color: var(--desc-mystia);
-  font-size: 1.18em;
-  margin-bottom: 25px;
-  margin-top: 6px;
-  font-weight: 500;
-  text-shadow: 0 2px 12px #0006;
+  font-size: 1.15em;
+  line-height: 1.6;
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 32px;
+}
+
+.home-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Dans la grille, l'écart remplace la marge du bas des cartes */
+.home-features section {
+  margin: 0;
+  padding: 24px 26px;
+}
+
+.home-feature--wide {
+  grid-column: 1 / -1;
+}
+
+.home-feature-title {
+  color: var(--accent);
+  font-size: 1.1em;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.home-feature-desc {
+  color: var(--desc-mystia);
+  font-size: 1em;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Titre de la page contact */
+.home-subtitle-desc {
+  color: #fff;
+  font-size: 1.25em;
+  font-weight: 600;
+  margin-bottom: 10px;
+  margin-top: 8px;
   text-align: left;
 }
 
@@ -538,8 +558,8 @@ header {
 }
 
   .home-logo {
-    width: 75%;
-    max-width: 120px;
+    width: 96px;
+    border-radius: 22px;
   }
 
   .header-actions {
@@ -572,31 +592,31 @@ header {
     margin-bottom: 12px;
   }
 
-  .home-title {
-    font-size: 1.75em;
-    margin-bottom: 10px;
-    margin-top: 14px;
+  .home-hero-title {
+    font-size: 1.7em;
   }
 
-  .home-desc {
-    font-size: 1em;
-    margin-bottom: 20px;
-    margin-top: 4px;
-  }
-
-  .home-subtitle {
-    font-size: 1.1em;
-    padding: 0 10px;
+  .home-tagline {
+    font-size: 0.8em;
   }
 
   .home-features-title {
-    font-size: 1.3em;
-    padding: 0 10px;
+    font-size: 1.4em;
+    margin-top: 40px;
   }
 
-  .home-subtitle-desc {
+  .home-intro {
     font-size: 1em;
   }
+
+  .home-features {
+    grid-template-columns: 1fr;
+  }
+
+  .home-features section {
+    padding: 20px;
+  }
+
 
 
 

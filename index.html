@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <title>Mystia – Accueil</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -34,14 +34,12 @@
     </header>
 
 
-    <main>
-        <div class="home-title" data-i18n="home_title"></div>
-        <div class="home-subtitle" data-i18n="home_subtitle"></div>
-        <div class="home-subtitle-desc" style="text-align: center;" data-i18n="home_tagline"></div>
-        <br>
-        <section>
-            <img src="img/mystic_revelation.webp" alt="Mystia Logo" class="home-logo">
-            <div class="home-subtitle-desc" style="text-align: center;" data-i18n="home_store_subtitle"></div>
+    <main class="home-main">
+        <!-- En-tête de page : le nom de marque est déjà dans la barre du haut -->
+        <div class="home-hero">
+            <img src="img/mystic_revelation.webp" alt="Mystic, la mascotte de Mystia" class="home-logo">
+            <h1 class="home-hero-title" data-i18n="home_subtitle"></h1>
+            <p class="home-tagline" data-i18n="home_tagline"></p>
             <div class="home-app-badges">
                 <!-- Badge App Store masqué jusqu'à l'acceptation de l'app ; lien à remettre : https://apps.apple.com/app/id6758009323
                 <a href="https://apps.apple.com/app/id6758009323" target="_blank" rel="noopener">
@@ -52,43 +50,44 @@
                     <img data-i18n-src="badge_google" alt="Télécharger sur Google Play" class="app-badge">
                 </a>
             </div>
-        </section>
-        <br>
-        <div class="home-features-title" data-i18n="home_title_features_desc"></div>
-        <br>
-        <div class="home-desc" data-i18n="home_intro"></div>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_1"></div>
-            <div class="home-desc" data-i18n="home_desc_1"></div>
-        </section>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_2"></div>
-            <div class="home-desc" data-i18n="home_desc_2"></div>
-        </section>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_3"></div>
-            <div class="home-desc" data-i18n="home_desc_3"></div>
-        </section>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_4"></div>
-            <div class="home-desc" data-i18n="home_desc_4"></div>
-        </section>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_5"></div>
-            <div class="home-desc" data-i18n="home_desc_5"></div>
-        </section>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_6"></div>
-            <div class="home-desc" data-i18n="home_desc_6"></div>
-        </section>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_7"></div>
-            <div class="home-desc" data-i18n="home_desc_7"></div>
-        </section>
-        <section>
-            <div class="home-subtitle-desc" data-i18n="home_title_8"></div>
-            <div class="home-desc" data-i18n="home_desc_8"></div>
-        </section>
+        </div>
+
+        <h2 class="home-features-title" data-i18n="home_title_features_desc"></h2>
+        <p class="home-intro" data-i18n="home_intro"></p>
+        <div class="home-features">
+            <section class="home-feature">
+                <h3 class="home-feature-title" data-i18n="home_title_1"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_1"></p>
+            </section>
+            <section class="home-feature">
+                <h3 class="home-feature-title" data-i18n="home_title_2"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_2"></p>
+            </section>
+            <section class="home-feature">
+                <h3 class="home-feature-title" data-i18n="home_title_3"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_3"></p>
+            </section>
+            <section class="home-feature">
+                <h3 class="home-feature-title" data-i18n="home_title_4"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_4"></p>
+            </section>
+            <section class="home-feature">
+                <h3 class="home-feature-title" data-i18n="home_title_5"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_5"></p>
+            </section>
+            <section class="home-feature">
+                <h3 class="home-feature-title" data-i18n="home_title_6"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_6"></p>
+            </section>
+            <section class="home-feature home-feature--wide">
+                <h3 class="home-feature-title" data-i18n="home_title_7"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_7"></p>
+            </section>
+            <section class="home-feature home-feature--wide">
+                <h3 class="home-feature-title" data-i18n="home_title_8"></h3>
+                <p class="home-feature-desc" data-i18n="home_desc_8"></p>
+            </section>
+        </div>
     </main>
     <nav class="nav-mobile hide" id="navMobile">
         <a href="index.html" data-i18n="menu_home">Accueil</a>
